@@ -23,4 +23,4 @@ config.assignments.push({
 });
 
 fs.writeFileSync(configPath, JSON.stringify(config, null, 2) + "\n");
-console.log(`Added "${title}" (due ${dueDate})`);
+console.log(`Added "${title}" (due ${dueDate})`); 
