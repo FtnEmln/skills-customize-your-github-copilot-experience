@@ -2,7 +2,7 @@
 
 ## 🎯 Objective
 
-Build a classic word-guessing game using Python strings, loops, user input, and random selection to practice core programming concepts.
+Build a classic word-guessing game using Python strings, loops, user input, and random selection to practice core programming concepts. 
 
 ## 📝 Tasks
 
